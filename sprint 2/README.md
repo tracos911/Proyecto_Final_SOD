@@ -19,4 +19,8 @@
 ## Videos
 
 ## lo que realizo cada integrante
-
+| Integrantes | Que hizo | Commits |
+|---|---|---|
+| Jeffrey florez prado | ----- | ---- |
+| Jean Paul López Bolaños | ---- | ---- |
+| Carlos Valencia | ----- | ---- |
