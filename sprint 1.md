@@ -58,7 +58,7 @@ date; cat ~/codigo_sprint1.txt
 <img width="1278" height="646" alt="image" src="https://github.com/user-attachments/assets/c0e5b6d3-a3b1-4afa-9d69-48c6a21e4ce0" />
 
 ## 2.VM de consola(g07-consola)
-instalacion de Rocky linux con particion manual: / ,swap, /home y /var. disco de 25 GB y 2 CPU.(añadir descripcion como en el ejemplo) 
+instalacion de Rocky linux con particion manual: / ,swap, /home y /var. disco de 25 GB y 2 CPU. 
 | Partición | Tamaño | Por que |
 |---|---|---|
 | / | 10gb | porque es del sistema y los programas |
