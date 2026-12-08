@@ -1,31 +1,38 @@
 ## Servicios - 2
 
-## Usuarios y grupo
+## Usuarios y grupo del linux
+Comandos usados
+
+## Captura de pantalla 11
+id, getent y ls -ld, y después un touch dentro de /srv/proyecto que funciona con un usuario del grupo y falla con otro que no lo es
  
 ## Sudo y permisos
 
+## Captura de pantalla 12
+
 ## Firewall
+
+## Captura de pantalla 13
 
 ## llave SSH y actualización
 
+## Captura de pantalla 14
+
 ## Script grafico
+
+## Captura de pantalla 15
 
 ## Script de consola
 
+## Captura de pantalla 16
+
 ## Procesos
+
+## Captura de pantalla 17
 
 ## Docker Engine
 
-## Capturas de pantalla
-id (un acceso permitido y uno negado.)
-
-getent group proyecto(un acceso permitido y uno negado.)
-
-ls -ld /srv/proyecto(un acceso permitido y uno negado.)
-
-## Significado 
-Qué significa: la línea de ls -ld muestra permisos drwxrws---: el dueño y el grupo tienen acceso total y los demás ninguno.
-Los otros siete puntos se documentan con el mismo formato.
+## Captura de pantalla 18
 
 ## Scripts 
 Los dos scripts están en la carpeta scripts/ del repositorio. En la página va un enlace a cada uno, una captura del script ejecutándose (desde el ícono en el caso del gráfico) y, en el de consola, un caso que funciona y uno que falla con su código de salida.
@@ -35,6 +42,6 @@ Los dos scripts están en la carpeta scripts/ del repositorio. En la página va 
 ## lo que realizo cada integrante
 | Integrantes | Que hizo | Commits |
 |---|---|---|
-| Jeffrey florez prado | ----- | ---- |
+| Jeffrey florez prado | Creo las pagina del sprint 2 | ---- |
 | Jean Paul López Bolaños | ---- | ---- |
 | Carlos Valencia | ----- | ---- |
