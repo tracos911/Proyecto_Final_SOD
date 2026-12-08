@@ -10,29 +10,43 @@ id, getent y ls -ld, y después un touch dentro de /srv/proyecto que funciona co
 
 ## Captura de pantalla 12
 
+(que muestra la captura)
+
 ## Firewall
 
 ## Captura de pantalla 13
+
+(que muestra la captura)
 
 ## llave SSH y actualización
 
 ## Captura de pantalla 14
 
+(que muestra la captura)
+
 ## Script grafico
 
 ## Captura de pantalla 15
+
+(que muestra la captura)
 
 ## Script de consola
 
 ## Captura de pantalla 16
 
+(que muestra la captura)
+
 ## Procesos
 
 ## Captura de pantalla 17
 
+(que muestra la captura)
+
 ## Docker Engine
 
 ## Captura de pantalla 18
+
+(que muestra la captura)
 
 ## Scripts 
 Los dos scripts están en la carpeta scripts/ del repositorio. En la página va un enlace a cada uno, una captura del script ejecutándose (desde el ícono en el caso del gráfico) y, en el de consola, un caso que funciona y uno que falla con su código de salida.
