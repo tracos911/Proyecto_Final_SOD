@@ -1,6 +1,12 @@
 ## Servicios - 2
 
 ## Usuarios y grupo del linux
+| nombre | usuario | grupo |
+|---|---|---|
+| Jeffrey florez prado | --- | --- |
+| Jean Paul López Bolaños | ---- | --- |
+| Carlos Valencia | ----- | --- |
+
 Comandos usados
 
 ## Captura de pantalla 11
