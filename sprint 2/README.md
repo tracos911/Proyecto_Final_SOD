@@ -7,9 +7,150 @@
 | Jean Paul López Bolaños | ---- | --- |
 | Carlos Valencia | ----- | --- |
 
-Comandos usados
+## Comandos usados
+Ubuntu
+
+```cd ~```
+
+```echo "YD07-J538" > codigo_sprint2.txt```
+
+```cat codigo_sprint2.txt```
+
+```date```
+
+Grupo y usuarios
+
+```sudo groupadd proyecto```
+
+```sudo adduser jeanpaul```
+
+```sudo adduser jeffrey```
+
+```sudo adduser carlos```
+
+```sudo adduser externo```
+
+Agregar los integrantes al grupo
+
+```sudo usermod -aG proyecto jeanpaul```
+
+```sudo usermod -aG proyecto jeffrey```
+
+```sudo usermod -aG proyecto carlos```
+
+Carpeta compartida
+
+```sudo mkdir -p /srv/proyecto```
+
+```sudo chown root:proyecto /srv/proyecto```
+
+```sudo chmod 2770 /srv/proyecto```
+
+Evidencia
+
+```id jeanpaul; id jeffrey; id carlos```
+
+```getent group proyecto```
+
+```ls -ld /srv/proyecto```
+
+```date```
+
+Acceso permitido y negado
+
+```su - jeanpaul```
+
+```touch /srv/proyecto/prueba.txt```
+
+```ls /srv/proyecto```
+
+```exit```
+
+```su - externo```
+
+```ls /srv/proyecto```
+
+```exit```
+
+```date```
+
+Rocky Linux
+
+```cd ~```
+
+```echo "YD07-J538" > codigo_sprint2.txt```
+
+```cat codigo_sprint2.txt```
+
+```date```
+
+Grupo y usuarios
+
+```sudo groupadd proyecto```
+
+```sudo useradd -m jeanpaul```
+
+```sudo passwd jeanpaul```
+
+```sudo useradd -m jeffrey```
+
+```sudo passwd jeffrey```
+
+```sudo useradd -m carlos```
+
+```sudo passwd carlos```
+
+```sudo useradd -m externo```
+
+```sudo passwd externo```
+
+Agregar los integrantes al grupo
+
+```sudo usermod -aG proyecto jeanpaul```
+
+```sudo usermod -aG proyecto jeffrey```
+
+```sudo usermod -aG proyecto carlos```
+
+Carpeta compartida
+
+```sudo mkdir -p /srv/proyecto```
+
+```sudo chown root:proyecto /srv/proyecto```
+
+```sudo chmod 2770 /srv/proyecto```
+
+Evidencia
+
+```id jeanpaul; id jeffrey; id carlos```
+
+```getent group proyecto```
+
+```ls -ld /srv/proyecto```
+
+```date```
+
+Acceso permitido y negado
+
+```su - jeanpaul```
+
+```touch /srv/proyecto/prueba.txt```
+
+```ls /srv/proyecto```
+
+```exit```
+
+```su - externo```
+
+```ls /srv/proyecto```
+
+```exit```
+
+```date```
 
 ## Captura de pantalla 11
+
+
 id, getent y ls -ld, y después un touch dentro de /srv/proyecto que funciona con un usuario del grupo y falla con otro que no lo es
 
 ## Ubuntu
@@ -36,6 +177,7 @@ rocky-acceso
 
  
 ## Sudo y permisos
+## Captura de pantalla 12
 ## Ubuntu
 ubuntu-sudo-grupo
 <img width="1759" height="939" alt="ubuntu-sudo-grupo" src="https://github.com/user-attachments/assets/8d6e3ae5-b9f2-4e18-8b2e-a589d0b88f3c" />
@@ -55,11 +197,6 @@ rocky-permisos-archivo
 <img width="1756" height="939" alt="rocky-permisos-archivo" src="https://github.com/user-attachments/assets/bfc12766-1df3-4027-9e2f-2152bcbf993b" />
 rocky-permisos
 <img width="1759" height="942" alt="rocky-permisos" src="https://github.com/user-attachments/assets/6eb891fd-b08a-4cd7-9e22-f0532ed14d97" />
-
-
-## Captura de pantalla 12
-
-(que muestra la captura)
 
 ## Firewall
 
