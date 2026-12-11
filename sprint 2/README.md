@@ -36,6 +36,26 @@ rocky-acceso
 
  
 ## Sudo y permisos
+## Ubuntu
+ubuntu-sudo-grupo
+<img width="1759" height="939" alt="ubuntu-sudo-grupo" src="https://github.com/user-attachments/assets/8d6e3ae5-b9f2-4e18-8b2e-a589d0b88f3c" />
+ubuntu-sudo
+<img width="1759" height="941" alt="ubuntu-sudo" src="https://github.com/user-attachments/assets/4ac55875-04e9-4146-9389-d5d621cff0ce" />
+ubuntu-permisos-archivo
+<img width="1759" height="943" alt="permisos de Ubuntu" src="https://github.com/user-attachments/assets/446fab51-0924-4653-aa5d-5312c84649ef" />
+ubuntu-permisos
+<img width="1759" height="945" alt="ubuntu-permisos" src="https://github.com/user-attachments/assets/4fda065f-ca58-4be9-830b-b454589e0e54" />
+
+## Rocky
+rocky-sudo-grupo
+<img width="1759" height="945" alt="rocky-sudo-grupo" src="https://github.com/user-attachments/assets/d49f2e77-acb2-40b5-a69e-67037d1a6fe3" />
+rocky-sudo
+<img width="1759" height="942" alt="rocky-sudo" src="https://github.com/user-attachments/assets/60be58b3-77bb-458a-adb4-93645b6326a2" />
+rocky-permisos-archivo
+<img width="1756" height="939" alt="rocky-permisos-archivo" src="https://github.com/user-attachments/assets/bfc12766-1df3-4027-9e2f-2152bcbf993b" />
+rocky-permisos
+<img width="1759" height="942" alt="rocky-permisos" src="https://github.com/user-attachments/assets/6eb891fd-b08a-4cd7-9e22-f0532ed14d97" />
+
 
 ## Captura de pantalla 12
 
