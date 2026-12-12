@@ -255,4 +255,4 @@ Los dos scripts están en la carpeta scripts/ del repositorio. En la página va 
 |---|---|---|
 | Jeffrey florez prado | Creo las pagina del sprint 2 | 11 |
 | Jean Paul López Bolaños | ---- | ---- |
-| Carlos Valencia | ejecutolos entornos en Rocky y Ubuntu y prueba de los comandos| 2 |
+| Carlos Valencia | ejecuto los entornos en Rocky y Ubuntu y probo los comandos| 2 |
