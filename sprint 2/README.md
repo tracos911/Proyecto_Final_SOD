@@ -255,6 +255,6 @@ Los dos scripts están en la carpeta scripts/ del repositorio. En la página va 
 | Integrantes | Que hizo | Commits |
 |---|---|---|
 | Jeffrey florez prado | Creo las pagina del sprint 2 | 11 |
-| Jean Paul López Bolaños | Hice el código YD07-J538, usuarios y grupo, sudo y permisos, SSH, actualización y firewall (Rocky), más el script gráfico en Ubuntu y el de consola en Rocky. Faltan procesos, Docker, el video y subir todo a GitHub. | ---- |
-| Carlos Valencia | Configuración y ejecución de los entornos en Rocky y Ubuntu, validación de permisos de usuario con sudo y pruebas de los comandos| ---- |
+| Jean Paul López Bolaños | Hice el código YD07-J538, usuarios y grupo, sudo y permisos, SSH, actualización y firewall (Rocky), más el script gráfico en Ubuntu y el de consola en Rocky. Faltan procesos, Docker, el video y subir todo a GitHub. | 20 |
+| Carlos Valencia | Configuración y ejecución de los entornos en Rocky y Ubuntu, validación de permisos de usuario con sudo y pruebas de los comandos| 9 |
 
