@@ -247,6 +247,6 @@ Los dos scripts están en la carpeta scripts/ del repositorio. En la página va 
 ## lo que realizo cada integrante
 | Integrantes | Que hizo | Commits |
 |---|---|---|
-| Jeffrey florez prado | Creo las pagina del sprint 2 | ---- |
+| Jeffrey florez prado | Creo las pagina del sprint 2 | 11 |
 | Jean Paul López Bolaños | ---- | ---- |
 | Carlos Valencia | ----- | ---- |
