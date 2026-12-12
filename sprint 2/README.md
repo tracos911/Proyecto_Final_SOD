@@ -224,14 +224,15 @@ rocky-update
 ## Script grafico
 
 ## Captura de pantalla 15
-
-(que muestra la captura)
-
-## Script de consola
+## Ubuntu
+ubuntu-script-grafico
+<img width="1759" height="941" alt="ubuntu-script-grafico" src="https://github.com/user-attachments/assets/f0517043-847e-4065-a55f-3918a6a230f0" />
 
 ## Captura de pantalla 16
-
-(que muestra la captura)
+## Rocky
+## Script de consola
+Script de consola
+<img width="1759" height="938" alt="Captura de pantalla 2026-12-11 234852" src="https://github.com/user-attachments/assets/3cdb2ce3-600d-4c9d-9522-92d044434788" />
 
 ## Procesos
 
@@ -254,5 +255,6 @@ Los dos scripts están en la carpeta scripts/ del repositorio. En la página va 
 | Integrantes | Que hizo | Commits |
 |---|---|---|
 | Jeffrey florez prado | Creo las pagina del sprint 2 | 11 |
-| Jean Paul López Bolaños | ---- | ---- |
-| Carlos Valencia | ejecuto los entornos en Rocky y Ubuntu y probo los comandos| 2 |
+| Jean Paul López Bolaños | Hice el código YD07-J538, usuarios y grupo, sudo y permisos, SSH, actualización y firewall (Rocky), más el script gráfico en Ubuntu y el de consola en Rocky. Faltan procesos, Docker, el video y subir todo a GitHub. | ---- |
+| Carlos Valencia | Configuración y ejecución de los entornos en Rocky y Ubuntu, validación de permisos de usuario con sudo y pruebas de los comandos| ---- |
+
