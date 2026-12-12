@@ -201,8 +201,13 @@ rocky-permisos
 ## Firewall
 
 ## Captura de pantalla 13
+## Ubuntu
+ubuntu-firewall
+<img width="1759" height="941" alt="ubuntu-firewall" src="https://github.com/user-attachments/assets/ef59a7a1-fefd-4be2-bc8d-379e32a3ebb2" />
 
-(que muestra la captura)
+## Rocky
+rocky-firewall
+<img width="1759" height="943" alt="rocky-firewall" src="https://github.com/user-attachments/assets/81f465c3-d47e-412e-b37c-dbdffa220639" />
 
 ## llave SSH y actualización
 
