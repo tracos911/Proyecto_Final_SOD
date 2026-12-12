@@ -3,9 +3,9 @@
 ## Usuarios y grupo del linux
 | nombre | usuario | grupo |
 |---|---|---|
-| Jeffrey florez prado | --- | --- |
-| Jean Paul López Bolaños | ---- | --- |
-| Carlos Valencia | ----- | --- |
+| Jeffrey florez prado | jeffrey | proyecto |
+| Jean Paul López Bolaños | jeanpaul | proyecto |
+| Carlos Valencia | carlos | proyecto |
 
 ## Comandos usados
 Ubuntu
