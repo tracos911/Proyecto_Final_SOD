@@ -212,8 +212,14 @@ rocky-firewall
 ## llave SSH y actualización
 
 ## Captura de pantalla 14
+## Ubuntu
+<img width="1759" height="943" alt="sudo apt update" src="https://github.com/user-attachments/assets/d825bbf3-2f87-4f1d-8e30-2b4211c14a25" />
 
-(que muestra la captura)
+## Rocky
+rocky-ssh
+<img width="1759" height="940" alt="rocky-ssh" src="https://github.com/user-attachments/assets/7a468c69-7167-4f60-9e11-db1ebcbb7c0c" />
+rocky-update
+<img width="1759" height="937" alt="rocky-update" src="https://github.com/user-attachments/assets/cf138cbd-0ac3-41f0-b050-97b923296ea2" />
 
 ## Script grafico
 
