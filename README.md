@@ -15,7 +15,6 @@ Nuestro objetivo es montar 2 maquinas virtuales(VM) con Linux en Virtualbox, con
 
 La versión escogida y su verificacion esta en la [ficha de version](https://github.com/tracos911/Proyecto_Final_SOD/blob/main/plan/ficha-version.md) y el reparto esta en el [plan de trabajo](https://github.com/tracos911/Proyecto_Final_SOD/blob/main/plan/plan-de-trabajo.md)
 ## Paginas del proyecto
-- [Sprint 0 - Arranque paso a paso]()
 - [Sprint 1 - Montaje](https://github.com/tracos911/Proyecto_Final_SOD/blob/main/sprint%201.md)
 - [Sprint 2 - Servicios](https://github.com/tracos911/Proyecto_Final_SOD/blob/main/sprint%202/README.md)
 - [Sprint 3 - Montaje](https://github.com/tracos911/Proyecto_Final_SOD/blob/main/sprint%203.md)
