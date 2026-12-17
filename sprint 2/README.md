@@ -235,16 +235,24 @@ Script de consola
 <img width="1759" height="938" alt="Captura de pantalla 2026-12-11 234852" src="https://github.com/user-attachments/assets/3cdb2ce3-600d-4c9d-9522-92d044434788" />
 
 ## Procesos
-
 ## Captura de pantalla 17
+## Ubuntu
+ubuntu-procesos
+<img width="1759" height="940" alt="ubuntu-procesos" src="https://github.com/user-attachments/assets/c63594cc-edd1-4dac-bf09-aff02af19ca7" />
 
-(que muestra la captura)
+## Rocky
+rocky-procesos
+<img width="1759" height="943" alt="rocky-procesos" src="https://github.com/user-attachments/assets/fc923718-84e6-4c60-8c2d-84a0ed1d293f" />
 
 ## Docker Engine
-
 ## Captura de pantalla 18
+## Ubuntu
+ubuntu-docker
+<img width="1759" height="943" alt="ubuntu-docker" src="https://github.com/user-attachments/assets/98e8bdb6-75b7-4ee4-a65a-48b765162451" />
 
-(que muestra la captura)
+## Rocky
+rocky-docker
+<img width="1758" height="944" alt="rocky-docker" src="https://github.com/user-attachments/assets/17d64d9d-3d27-4222-8fac-d7813f8ee2ac" />
 
 ## Scripts 
 Los dos scripts están en la carpeta scripts/ del repositorio. En la página va un enlace a cada uno, una captura del script ejecutándose (desde el ícono en el caso del gráfico) y, en el de consola, un caso que funciona y uno que falla con su código de salida.
