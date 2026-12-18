@@ -6,20 +6,46 @@ Comandos
 
 ## Captura de pantalla 19
  el Dockerfile abierto en el repositorio
+ <img width="1365" height="689" alt="captura-19-dockerfile" src="https://github.com/user-attachments/assets/99bbd7ad-d9e2-4fd5-a3fd-4d46badeeb7b" />
 
  ## Captura de pantalla 20
  docker build terminando bien y docker images mostrando g07-alpine, con prompt y fecha
+ <img width="1759" height="943" alt="captura-20-build" src="https://github.com/user-attachments/assets/76fc9fe3-966a-4e13-b4f2-da2b9bed8866" />
 
 ## 2.Contenedor
 Ejecutamos un contenedor interactivo con la imagen y mostramos cada comando: run, ps, exec, logs, stop, rm e inspect. Para cada uno una captura y una explicación breve.(Editar breve explicacion)
 | Comando | Que hace |
 |---|---|
-|1. |   |
-|2. |   |
-|3. |   |
+|1. run | Crea e inicia el contenedor g07c a partir de la imagen, en modo interactivo y en segundo plano |
+|2. ps | Lista los contenedores que están en ejecución  |
+|3. exec | Ejecuta un comando dentro del contenedor activo; aquí comprueba que git quedó instalado |
+|4. logs | 	Muestra lo que el contenedor imprimió, en este caso hola grupo 7 |
+|5. inspect | Muestra la configuración y el estado del contenedor en detalle |
+|6. stop | Detiene el contenedor |
+|7. rm | Elimina el contenedor ya detenido |
 
 ## Capturas de los comandos
 los siete comandos, con su resultado, el prompt y la fecha
+## run
+<img width="1759" height="942" alt="captura-run" src="https://github.com/user-attachments/assets/a4281ee3-24a4-4b13-a6de-58708aabd718" />
+
+## ps
+<img width="1759" height="942" alt="captura-ps" src="https://github.com/user-attachments/assets/6e91cc32-83b2-4da8-99a3-32eaea0a7df1" />
+
+## exec
+<img width="1759" height="941" alt="captura-exec" src="https://github.com/user-attachments/assets/802da987-e23d-4539-9c62-97eb072374f9" />
+
+## logs
+<img width="1759" height="944" alt="captura-logs" src="https://github.com/user-attachments/assets/120345e0-d8a9-484e-bebc-6f67a9d3aeb5" />
+
+## inspect
+<img width="1759" height="941" alt="captura-inspect" src="https://github.com/user-attachments/assets/9232a6b8-c4ba-417d-8213-9fdb7de55ebd" />
+
+## stop
+<img width="1759" height="943" alt="captura-stop" src="https://github.com/user-attachments/assets/3ce9ec8b-7ce7-4c33-9f4a-3faf229dbaa6" />
+
+## rm
+<img width="1759" height="941" alt="captura-rm" src="https://github.com/user-attachments/assets/a6916750-a531-4898-a9cb-8ba127c12f5b" />
 
 ## 3.Docker hub
 Etiquetamos la imagen como usuario/nombre:versión, la publicamos, borramos la copia local y la bajamos de nuevo.(Editar breve explicacion)
@@ -27,15 +53,19 @@ Comandos
 El README de la imagen en Docker Hub dice el nombre del grupo, la distribución base, las herramientas instaladas y el comando docker run para usarla.
 ## Captura de pantalla 21
 el push terminado]
+<img width="1759" height="942" alt="captura-21-push" src="https://github.com/user-attachments/assets/9a62a77b-9627-45d2-9f6f-d80aad99337b" />
 
 ## Captura de pantalla 22
 la página pública de la imagen en Docker Hub, con la URL a la vista
+<img width="1365" height="729" alt="captura-22-hub" src="https://github.com/user-attachments/assets/22260b5b-1b82-4131-9ffa-f096e90b7fa9" />
 
 ## Captura de pantalla 23
 el pull después de borrar la imagen local
+<img width="1759" height="940" alt="captura-23-pull" src="https://github.com/user-attachments/assets/bdb0808f-77ca-413c-b050-5629db30d037" />
 
 ## Captura de pantalla 24
 el README de la imagen
+<img width="1365" height="726" alt="captura-24-readme" src="https://github.com/user-attachments/assets/feda3a25-22bf-403f-833e-a6514763de2e" />
 
 ## 4.Kurbenetes
 En la VM de consola (con 3 GB de RAM) instalamos Minikube, que trae su propio kubectl (vale escribir kubectl o minikube kubectl --), y lo arrancamos con el usuario normal, no con sudo ni como root: minikube start --driver=docker
