@@ -20,7 +20,7 @@ La versión escogida y su verificacion esta en la [ficha de version](https://git
 - [Sprint 3 - Montaje](https://github.com/tracos911/Proyecto_Final_SOD/blob/main/sprint%203.md)
 
 ## Conclusion
-- ## Jeffrey Florez Prado
+## Jeffrey Florez Prado
 En este proyecto me encargué del repositorio, la coordinación del grupo y la construcción de la página del sitio. Aprendí a organizar un proyecto en GitHub con carpetas por sprint y a documentar cada punto con comandos, capturas y una explicación breve de lo que muestran. También vi la importancia de los commits con mensajes claros, porque dejan un registro de quién hizo cada parte. La mayor dificultad fue coordinar los tiempos del grupo y reunir las capturas de las dos máquinas virtuales antes de cada cierre. Este trabajo me ayudó a entender que documentar es parte del trabajo técnico y no un paso aparte.
 
 ## Jean Paul López Bolaños
