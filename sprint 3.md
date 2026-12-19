@@ -115,7 +115,7 @@ get pods con 4 réplicas, antes y después de borrar un pod
 
 ## Video del sprint 3 (5 minutos)
 
-https://youtu.be/8EUEPfiuu1k
+
 
 ## Lo que realizo cada integrante 
 | Integrantes | Que hizo | Commits |
