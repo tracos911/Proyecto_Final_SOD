@@ -17,7 +17,7 @@ La versión escogida y su verificacion esta en la [ficha de version](https://git
 ## Paginas del proyecto
 - [Sprint 1 - Montaje](https://github.com/tracos911/Proyecto_Final_SOD/blob/main/sprint%201.md)
 - [Sprint 2 - Servicios](https://github.com/tracos911/Proyecto_Final_SOD/blob/main/sprint%202/README.md)
-- [Sprint 3 - Montaje](https://github.com/tracos911/Proyecto_Final_SOD/blob/main/sprint%203.md)
+- [Sprint 3 - Cierre](https://github.com/tracos911/Proyecto_Final_SOD/blob/main/sprint%203.md)
 
 ## Conclusion
 ## Jeffrey Florez Prado
