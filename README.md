@@ -6,7 +6,7 @@ Nuestro objetivo es montar 2 maquinas virtuales(VM) con Linux en Virtualbox, con
 |---|---|
 | Jeffrey Florez prado | creacion de repertorio y cordinacion |
 | Jean Paul López Bolaños | Configuración de las dos VM (usuarios y grupo, sudo y permisos, firewall, llave SSH, actualización y scripts), y en el Sprint 3 el Dockerfile, el contenedor, la publicación en Docker Hub |
-| Carlos Valencia | --- |
+| Carlos Valencia | Instaló Minikube, creó el Deployment con 2 réplicas de la imagen de Docker Hub, la escaló a 4 y comprobó que al borrar un pod se recrea solo. |
 
 ## Distribuciones del grupo
 | VM grafica | VM de consola | Imagen base de Dockerfile |
