@@ -1,7 +1,7 @@
 ## Sprint - Cierre
 
 ## 1.Dockerfile
-Partimos de la imagen base asignada al grupo 07, Alpine. Con su gestor de paquetes (apk) instalamos git, curl, un editor y un compilador, y creamos un usuario sin permisos de administrador. Cada instrucción lleva un comentario.(Editar breve explicacion)
+Partimos de la imagen base asignada al grupo 07, Alpine. Con su gestor de paquetes (apk) instalamos git, curl, un editor y un compilador, y creamos un usuario sin permisos de administrador. Cada instrucción lleva un comentario.
 Comandos
 
 ## Captura de pantalla 19
@@ -13,7 +13,7 @@ Comandos
  <img width="1759" height="943" alt="captura-20-build" src="https://github.com/user-attachments/assets/76fc9fe3-966a-4e13-b4f2-da2b9bed8866" />
 
 ## 2.Contenedor
-Ejecutamos un contenedor interactivo con la imagen y mostramos cada comando: run, ps, exec, logs, stop, rm e inspect. Para cada uno una captura y una explicación breve.(Editar breve explicacion)
+Ejecutamos un contenedor interactivo con la imagen y mostramos cada comando: run, ps, exec, logs, stop, rm e inspect. Para cada uno una captura y una explicación breve.
 | Comando | Que hace |
 |---|---|
 |1. run | Crea e inicia el contenedor g07c a partir de la imagen, en modo interactivo y en segundo plano |
@@ -52,7 +52,7 @@ Etiquetamos la imagen como usuario/nombre:versión, la publicamos, borramos la c
 Comandos
 El README de la imagen en Docker Hub dice el nombre del grupo, la distribución base, las herramientas instaladas y el comando docker run para usarla.
 ## Captura de pantalla 21
-el push terminado]
+el push terminado
 <img width="1759" height="942" alt="captura-21-push" src="https://github.com/user-attachments/assets/9a62a77b-9627-45d2-9f6f-d80aad99337b" />
 
 ## Captura de pantalla 22
