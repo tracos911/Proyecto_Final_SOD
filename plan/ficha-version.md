@@ -26,9 +26,9 @@
 
 | Elemento | Estado |
 |---|---|
-| Xubuntu | Pendiente |
-| Rocky Linux | Pendiente |
-| Alpine | Pendiente |
+| Xubuntu | Verificado |
+| Rocky Linux | Verificado |
+| Alpine | Verificado |
 
 Las instalaciones y verificaciones se realizarán durante el desarrollo del proyecto.
 
