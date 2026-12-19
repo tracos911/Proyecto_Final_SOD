@@ -101,7 +101,7 @@ kubectl get nodes con el nodo Ready
 ## Captura de pantalla 26
 el YAML en el repositorio y kubectl get pods -o wide con 2 réplicas
 
-<img width="1919" height="1030" alt="image" src="https://github.com/user-attachments/assets/ba9aa960-71a1-41b6-a13b-1073b788ece2" />
+<img width="1919" height="1030" alt="image" src="https://github.com/user-attachments/assets/d6703853-b65b-4fea-90bc-93e1a33a7b9d" />
 
 ## Captura de pantalla 27
 git --version y whoami dentro del pod
