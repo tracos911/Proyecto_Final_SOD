@@ -48,7 +48,7 @@ los siete comandos, con su resultado, el prompt y la fecha
 <img width="1759" height="941" alt="captura-rm" src="https://github.com/user-attachments/assets/a6916750-a531-4898-a9cb-8ba127c12f5b" />
 
 ## 3.Docker hub
-Etiquetamos la imagen como usuario/nombre:versión, la publicamos, borramos la copia local y la bajamos de nuevo.(Editar breve explicacion)
+Etiquetamos la imagen como usuario/nombre:versión, la publicamos, borramos la copia local y la bajamos de nuevo.
 Comandos
 El README de la imagen en Docker Hub dice el nombre del grupo, la distribución base, las herramientas instaladas y el comando docker run para usarla.
 ## Captura de pantalla 21
