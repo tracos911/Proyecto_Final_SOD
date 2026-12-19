@@ -86,6 +86,8 @@ el YAML en el repositorio y kubectl get pods -o wide con 2 réplicas
 ## Captura de pantalla 27
 git --version y whoami dentro del pod
 
+<img width="889" height="473" alt="image" src="https://github.com/user-attachments/assets/1d7bfa61-35b5-4438-a235-9dc548c54337" />
+
 ## Captura de pantalla 28
 get pods con 4 réplicas, antes y después de borrar un pod
 
