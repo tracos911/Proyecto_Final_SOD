@@ -96,7 +96,7 @@ minikube kubectl -- get pods
 ## Captura de pantalla 25
 kubectl get nodes con el nodo Ready
 
-<img width="848" height="587" alt="image" src="https://github.com/user-attachments/assets/f1fc0b10-0a9f-4282-852e-425ddee7ec32" />
+<img width="1919" height="1032" alt="image" src="https://github.com/user-attachments/assets/b983cc32-ab4e-4f1e-82ca-a0d48925ba3a" />
 
 ## Captura de pantalla 26
 el YAML en el repositorio y kubectl get pods -o wide con 2 réplicas
