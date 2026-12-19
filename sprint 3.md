@@ -92,9 +92,9 @@ get pods con 4 réplicas, antes y después de borrar un pod
 ## Lo que realizo cada integrante 
 | Integrantes | Que hizo | Commits |
 |---|---|---|
-| Jeffrey florez prado | --- | --- |
-| Jean Paul López Bolaños | el Dockerfile, el contenedor, la publicación en Docker Hub | 35 | 
-| Carlos Valencia | --- | --- |
+| Jeffrey florez prado | Repositorio, coordinación y la página del sitio | 17 |
+| Jean Paul López Bolaños | Configuración de las dos VM (usuarios y grupo, sudo y permisos, firewall, SSH, actualización y scripts), y en el Sprint 3 el Dockerfile, el contenedor y la publicación en Docker Hub | 15 | 
+| Carlos Valencia | Kubernetes (Minikube, Deployment, escalado y recreación de pods) | 10 |
 
 
 
