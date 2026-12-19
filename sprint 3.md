@@ -93,7 +93,7 @@ get pods con 4 réplicas, antes y después de borrar un pod
 | Integrantes | Que hizo | Commits |
 |---|---|---|
 | Jeffrey florez prado | --- | --- |
-| Jean Paul López Bolaños | el Dockerfile, el contenedor, la publicación en Docker Hub | --- | 
+| Jean Paul López Bolaños | el Dockerfile, el contenedor, la publicación en Docker Hub | 35 | 
 | Carlos Valencia | --- | --- |
 
 
