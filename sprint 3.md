@@ -74,6 +74,7 @@ Creamos un Deployment con 2 réplicas de nuestra imagen de Docker Hub. Como la i
 Comandos
 ## Captura de pantalla 25
 kubectl get nodes con el nodo Ready
+<img width="1759" height="940" alt="captura-25-nodes" src="https://github.com/user-attachments/assets/12c3c523-1984-4cc1-85e3-d17f1a8e52e4" />
 
 ## Captura de pantalla 26
 el YAML en el repositorio y kubectl get pods -o wide con 2 réplicas
