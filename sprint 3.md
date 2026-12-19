@@ -71,7 +71,7 @@ el README de la imagen
 En la VM de consola (con 3 GB de RAM) instalamos Minikube, que trae su propio kubectl (vale escribir kubectl o minikube kubectl --), y lo arrancamos con el usuario normal, no con sudo ni como root: minikube start --driver=docker
 Creamos un Deployment con 2 réplicas de nuestra imagen de Docker Hub. Como la imagen no tiene un servicio, el YAML lleva command: ["sleep", "infinity"] para que el contenedor no termine.
 
-##Comandos
+## Comandos
 
 minikube start --driver=docker
 
