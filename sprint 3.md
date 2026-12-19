@@ -91,6 +91,8 @@ git --version y whoami dentro del pod
 ## Captura de pantalla 28
 get pods con 4 réplicas, antes y después de borrar un pod
 
+<img width="842" height="468" alt="image" src="https://github.com/user-attachments/assets/7dff9786-4ca8-4384-a4e4-c5a5a928cfb7" />
+
 ## Lo que realizo cada integrante 
 | Integrantes | Que hizo | Commits |
 |---|---|---|
