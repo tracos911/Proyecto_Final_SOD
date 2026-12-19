@@ -259,7 +259,7 @@ Los dos scripts están en la carpeta scripts/ del repositorio. En la página va 
 
 ## Video del sprint 2(4 minutos)
 
-https://youtu.be/8EUEPfiuu1k
+https://youtu.be/uuz6DjgydBs
 
 ## lo que realizo cada integrante
 | Integrantes | Que hizo | Commits |
