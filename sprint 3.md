@@ -75,6 +75,9 @@ Comandos
 ## Captura de pantalla 25
 kubectl get nodes con el nodo Ready
 
+<img width="1391" height="742" alt="image" src="https://github.com/user-attachments/assets/7a81b036-155f-4012-a2ab-df6f06871862" />
+
+
 ## Captura de pantalla 26
 el YAML en el repositorio y kubectl get pods -o wide con 2 réplicas
 
