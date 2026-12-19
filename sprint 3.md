@@ -113,7 +113,7 @@ get pods con 4 réplicas, antes y después de borrar un pod
 
 <img width="842" height="468" alt="image" src="https://github.com/user-attachments/assets/7dff9786-4ca8-4384-a4e4-c5a5a928cfb7" />
 
-## Video del sprint 3 (4 minutos)
+## Video del sprint 3 (5 minutos)
 
 https://youtu.be/8EUEPfiuu1k
 
